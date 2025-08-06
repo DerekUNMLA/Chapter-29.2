@@ -1,0 +1,213 @@
+<!DOCTYPE html><html lang="en"><head><meta http-equiv="Content-Security-Policy" content="default-src 'self' 'unsafe-inline' 'unsafe-eval' data: blob: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://code.jquery.com https://unpkg.com https://d3js.org https://threejs.org https://cdn.plot.ly https://stackpath.bootstrapcdn.com https://maps.googleapis.com https://cdn.tailwindcss.com https://ajax.googleapis.com https://kit.fontawesome.com https://cdn.datatables.net https://maxcdn.bootstrapcdn.com https://code.highcharts.com https://tako-static-assets-production.s3.amazonaws.com https://www.youtube.com https://fonts.googleapis.com https://fonts.gstatic.com https://pfst.cf2.poecdn.net https://puc.poecdn.net https://i.imgur.com https://wikimedia.org https://*.icons8.com https://*.giphy.com https://picsum.photos https://images.unsplash.com; frame-src 'self' https://www.youtube.com https://trytako.com; child-src 'self'; manifest-src 'self'; worker-src 'self'; upgrade-insecure-requests; block-all-mixed-content;">
+  <meta charset="UTF-8">
+  <title>Adaptive Immunity Labeling Activity</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      background-color: #f0f9ff;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 1rem;
+    }
+
+    h2 {
+      font-size: 1.5rem;
+      font-weight: bold;
+      margin-bottom: 0.5rem;
+    }
+
+    p {
+      margin-bottom: 1rem;
+      font-size: 0.95rem;
+    }
+
+    button {
+      margin-bottom: 1rem;
+      padding: 0.5rem 1rem;
+      background-color: #2563eb;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      font-size: 0.9rem;
+      cursor: pointer;
+    }
+
+    #congrats {
+      display: none;
+      margin-top: 0.5rem;
+      margin-bottom: 0.5rem;
+      background: #d1fae5;
+      padding: 1rem;
+      border: 2px solid #10b981;
+      border-radius: 8px;
+      color: #065f46;
+      font-weight: bold;
+    }
+
+    #container {
+      position: relative;
+      width: 600px;
+      border: 2px solid #94a3b8;
+      background: white;
+    }
+
+    #activity-image {
+      width: 100%;
+      display: block;
+    }
+
+    .label-box {
+      position: absolute;
+      z-index: 15;
+      transform: translate(-50%, -10px);
+    }
+
+    select {
+      padding: 6px;
+      font-size: 0.85rem;
+      border-radius: 4px;
+      border: 1px solid #ccc;
+      width: 220px;
+      background-color: white;
+      opacity: 1 !important;
+    }
+
+    .correct {
+      background-color: #d1fae5 !important;
+      border-color: #10b981 !important;
+    }
+
+    .incorrect {
+      background-color: #fee2e2 !important;
+      border-color: #dc2626 !important;
+    }
+  </style>
+</head>
+<body>
+
+<h2>🧠 Adaptive Immunity Labeling Activity</h2>
+
+<!-- 🎉 Success message shown here -->
+<div id="congrats">🎉 All 6 steps correctly labeled! Excellent work!</div>
+
+<p>Label the diagram by selecting the correct immune system step for each marker.</p>
+<button onclick="location.reload()">🔁 Reset</button>
+
+<div id="container">
+  <img id="activity-image" src="https://i.imgur.com/NNVgGKv.jpg" alt="Immune Response Diagram">
+
+  <!-- Step 1 -->
+  <div class="label-box" style="top: 68px; left: 528px;">
+    <select onchange="checkAnswer(this, 1)">
+      <option value="">Select Step</option>
+      <option value="1">Macrophage engulfs bacterium.</option>
+      <option value="3">Macrophage travels to lymph node.</option>
+      <option value="4">Helper T cells recognize antigens and bind to macrophage.</option>
+      <option value="6">Effector cells interact with B cells, secreting cytokines to boost immunity.</option>
+      <option value="5">Activated helper T cells divide into memory and effector cells.</option>
+      <option value="2">Antigens from invader attach to proteins on macrophage.</option>
+    </select>
+  </div>
+
+  <!-- Step 2 -->
+  <div class="label-box" style="top: 149px; left: 528px;">
+    <select onchange="checkAnswer(this, 2)">
+      <option value="">Select Step</option>
+      <option value="6">Effector cells interact with B cells, secreting cytokines to boost immunity.</option>
+      <option value="2">Antigens from invader attach to proteins on macrophage.</option>
+      <option value="5">Activated helper T cells divide into memory and effector cells.</option>
+      <option value="4">Helper T cells recognize antigens and bind to macrophage.</option>
+      <option value="3">Macrophage travels to lymph node.</option>
+      <option value="1">Macrophage engulfs bacterium.</option>
+    </select>
+  </div>
+
+  <!-- Step 3 -->
+  <div class="label-box" style="top: 286px; left: 528px;">
+    <select onchange="checkAnswer(this, 3)">
+      <option value="">Select Step</option>
+      <option value="3">Macrophage travels to lymph node.</option>
+      <option value="2">Antigens from invader attach to proteins on macrophage.</option>
+      <option value="1">Macrophage engulfs bacterium.</option>
+      <option value="4">Helper T cells recognize antigens and bind to macrophage.</option>
+      <option value="6">Effector cells interact with B cells, secreting cytokines to boost immunity.</option>
+      <option value="5">Activated helper T cells divide into memory and effector cells.</option>
+    </select>
+  </div>
+
+  <!-- Step 4 -->
+  <div class="label-box" style="top: 395px; left: 528px;">
+    <select onchange="checkAnswer(this, 4)">
+      <option value="">Select Step</option>
+      <option value="4">Helper T cells recognize antigens and bind to macrophage.</option>
+      <option value="6">Effector cells interact with B cells, secreting cytokines to boost immunity.</option>
+      <option value="1">Macrophage engulfs bacterium.</option>
+      <option value="5">Activated helper T cells divide into memory and effector cells.</option>
+      <option value="3">Macrophage travels to lymph node.</option>
+      <option value="2">Antigens from invader attach to proteins on macrophage.</option>
+    </select>
+  </div>
+
+  <!-- Step 5 -->
+  <div class="label-box" style="top: 519px; left: 528px;">
+    <select onchange="checkAnswer(this, 5)">
+      <option value="">Select Step</option>
+      <option value="5">Activated helper T cells divide into memory and effector cells.</option>
+      <option value="6">Effector cells interact with B cells, secreting cytokines to boost immunity.</option>
+      <option value="1">Macrophage engulfs bacterium.</option>
+      <option value="3">Macrophage travels to lymph node.</option>
+      <option value="4">Helper T cells recognize antigens and bind to macrophage.</option>
+      <option value="2">Antigens from invader attach to proteins on macrophage.</option>
+    </select>
+  </div>
+
+  <!-- Step 6 -->
+  <div class="label-box" style="top: 637px; left: 528px;">
+    <select onchange="checkAnswer(this, 6)">
+      <option value="">Select Step</option>
+      <option value="6">Effector cells interact with B cells, secreting cytokines to boost immunity.</option>
+      <option value="5">Activated helper T cells divide into memory and effector cells.</option>
+      <option value="2">Antigens from invader attach to proteins on macrophage.</option>
+      <option value="1">Macrophage engulfs bacterium.</option>
+      <option value="3">Macrophage travels to lymph node.</option>
+      <option value="4">Helper T cells recognize antigens and bind to macrophage.</option>
+    </select>
+  </div>
+</div>
+
+<script>
+  const correctAnswers = {
+    1: "1",
+    2: "2",
+    3: "3",
+    4: "4",
+    5: "5",
+    6: "6"
+  };
+
+  let correctCount = 0;
+
+  function checkAnswer(select, step) {
+    const chosen = select.value;
+    if (chosen === correctAnswers[step]) {
+      if (!select.classList.contains("correct")) {
+        correctCount++;
+      }
+      select.classList.remove("incorrect");
+      select.classList.add("correct");
+      select.disabled = true;
+
+      if (correctCount === 6) {
+        document.getElementById("congrats").style.display = "block";
+      }
+    } else {
+      select.classList.remove("correct");
+      select.classList.add("incorrect");
+    }
+  }
+</script>
+
+
+
+</body></html>
